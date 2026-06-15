@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["prime-finder", "prime-finder-split", "prime-lib"]
+
+[profile.release]
+strip = true
