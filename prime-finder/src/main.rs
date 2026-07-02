@@ -1,5 +1,3 @@
-#![feature(optimize_attribute)]
-
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::Instant;
 use clap::Parser;
@@ -14,7 +12,6 @@ fn get_iterations() -> u64 {
     ITERATIONS.load(Ordering::Relaxed)
 }
 
-#[cfg_attr(feature = "optimize_speed", optimize(speed))]
 fn is_prime(n: u64) -> bool {
     if n < 2 {
         return false;
